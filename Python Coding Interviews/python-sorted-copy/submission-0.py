@@ -9,7 +9,6 @@ def sort_numbers(numbers: List[int]) -> List[int]:
     return sorted(numbers, key=abs, reverse=True)
 
 
-# do not modify below this line
 original_words = ["cherry", "apple", "blueberry", "banana", "watermelon", "zucchini", "kiwi", "pear"]
 
 print(original_words)
