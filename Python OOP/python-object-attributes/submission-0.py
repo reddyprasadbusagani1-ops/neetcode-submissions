@@ -7,12 +7,10 @@ class Pet:
 
 whiskers = Pet("Whiskers", "cat", 6, 8)
 
-# Print initial attributes
+
 print(f"Initial Attributes: {whiskers.name} ({whiskers.species}) - Hunger: {whiskers.hunger}, Energy: {whiskers.energy}")
 
-# Modify attributes
 whiskers.hunger -= 3
 whiskers.energy += 2
 
-# Print modified attributes
 print(f"Modified Attributes: {whiskers.name} ({whiskers.species}) - Hunger: {whiskers.hunger}, Energy: {whiskers.energy}")
