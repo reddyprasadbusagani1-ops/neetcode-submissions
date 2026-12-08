@@ -1,5 +1,3 @@
-# NeetCode provides the TreeNode class.
-
 class Solution:
     def isBalanced(self, root):
         def dfs(node):
