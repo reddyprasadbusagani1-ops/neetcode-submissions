@@ -1,7 +1,5 @@
 from collections import deque
 
-# NeetCode provides the TreeNode class.
-
 class Solution:
     def rightSideView(self, root):
         if root is None:
