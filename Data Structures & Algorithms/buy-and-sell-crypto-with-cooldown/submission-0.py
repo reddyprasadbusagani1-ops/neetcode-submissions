@@ -6,13 +6,11 @@ class Solution:
 
         for i in range(n - 1, -1, -1):
 
-            # We can buy or skip
             dp[i][1] = max(
                 -prices[i] + dp[i + 1][0],
                 dp[i + 1][1]
             )
 
-            # We can sell or skip
             dp[i][0] = max(
                 prices[i] + dp[i + 2][1],
                 dp[i + 1][0]
