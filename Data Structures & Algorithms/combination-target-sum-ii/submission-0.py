@@ -13,8 +13,6 @@ class Solution:
                 return
 
             for i in range(start, len(candidates)):
-
-                # Skip duplicate values at the same recursion level
                 if i > start and candidates[i] == candidates[i - 1]:
                     continue
 
@@ -23,7 +21,6 @@ class Solution:
 
                 current.append(candidates[i])
 
-                # Move to i + 1 because each element can be used once
                 backtrack(i + 1, remaining - candidates[i])
 
                 current.pop()
