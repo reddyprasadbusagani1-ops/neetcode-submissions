@@ -1,5 +1,3 @@
-# NeetCode provides the TreeNode class.
-
 class Solution:
     def diameterOfBinaryTree(self, root):
         diameter = 0
