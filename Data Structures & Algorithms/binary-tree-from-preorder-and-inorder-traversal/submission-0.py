@@ -1,5 +1,3 @@
-# NeetCode provides the TreeNode class.
-
 class Solution:
     def buildTree(self, preorder, inorder):
         inorder_map = {
