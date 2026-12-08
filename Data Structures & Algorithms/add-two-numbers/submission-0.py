@@ -1,5 +1,3 @@
-# NeetCode provides the ListNode class.
-
 class Solution:
     def addTwoNumbers(self, l1, l2):
         dummy = ListNode(0)
